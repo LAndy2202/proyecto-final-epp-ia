@@ -13,8 +13,6 @@
 - `datos/dataset_final_epp.csv`: resultado final de integración (1 000 registros, 20 atributos).
 - `figuras/`: 5 gráficos reales generados por el Notebook.
 - `datos/metricas_modelos.csv`: métricas de los modelos.
-- `wiki/INFORME_WIKI.md`: informe listo para copiar a la Wiki del repositorio.
-- `GUIA_PASO_A_PASO.md`: instrucciones para Colab y GitHub.
 
 ## Ejecución en Google Colab
 1. Abre https://colab.research.google.com/ y carga `notebooks/Proyecto_Final_EPP_IA.ipynb`.
