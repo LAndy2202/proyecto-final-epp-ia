@@ -23,16 +23,5 @@
 4. Se recrearán la base SQLite, el dataset integrado y los gráficos; al final se descargará `resultados_epp_para_github.zip`.
 5. Los resultados originales ya están guardados dentro de este proyecto para inspección inmediata.
 
-## Ejecución local (opcional)
-En la carpeta raíz del proyecto:
-
-```bash
-python -m pip install -r requirements.txt
-python scripts/crear_base_datos.py
-jupyter notebook notebooks/Proyecto_Final_EPP_IA.ipynb
-```
-
-Ejecuta todas las celdas. No abras el Notebook desde una carpeta ajena a la raíz del proyecto.
-
 ## Desempeño demostrado (datos simulados)
 Regresión logística: exactitud 74,00 %, F1 macro 0,6330; bosque aleatorio: exactitud 72,00 %, F1 macro 0,5173. No representa precisión de un sistema real de seguridad.
